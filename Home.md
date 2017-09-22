@@ -24,7 +24,9 @@ User can switch from calendar view to weekly view and see a detailed weekly sche
 <li>User can change default color scheme in website settings.</li>
 
 ## Team Roles
-Keith Carolus - AWS server configuration, administration, and security, architectural and interface design and abstraction, support in all areas as needed
-Kun Woo Cho - Frontend and backend development for lists, GPS and voice add-on features
-Robert Rosenthal - Database, server side scripting, 404 not found page, memes
-Simran Singh - Frontend and backend development for calendar, list and calendar integration add-on feature
+<ul>
+<li>Keith Carolus - AWS server configuration, administration, and security, architectural and interface design and abstraction, support in all areas as needed</li>
+<li>Kun Woo Cho - Frontend and backend development for lists, GPS and voice add-on features</li>
+<li>Robert Rosenthal - Database, server side scripting, 404 not found page, memes</li>
+<li>Simran Singh - Frontend and backend development for calendar, list and calendar integration add-on feature</li>
+</ul>
