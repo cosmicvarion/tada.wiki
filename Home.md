@@ -24,7 +24,7 @@ User can switch from calendar view to weekly view and see a detailed weekly sche
 <li>User can change default color scheme in website settings.</li>
 </ul>
 
-### Team Roles
+# Team Roles
 <ul>
 <li>Keith Carolus - AWS server configuration, administration, and security, architectural and interface design and abstraction, support in all areas as needed</li>
 <li>Kun Woo Cho - Frontend and backend development for lists, GPS and voice add-on features</li>
