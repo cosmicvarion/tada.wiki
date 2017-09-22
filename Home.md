@@ -22,6 +22,7 @@ User can switch from calendar view to weekly view and see a detailed weekly sche
 <li>On the top of the main window, a warning modal alerts the upcoming events.</li>
 <li>In the login page, the user can reset the password by clicking a “Forgot Password” link, which sends an arbitrary password to the user’s email account. After the user is accessed to his/her account, the user can change the password.</li>
 <li>User can change default color scheme in website settings.</li>
+</ul>
 
 ## Team Roles
 <ul>
