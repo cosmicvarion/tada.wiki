@@ -1,7 +1,7 @@
-### Welcome to the tada wiki!
+Welcome to the tada wiki!
 
 # User Stories:
-## MVP:
+### MVP:
 <ul>
 <li>The login system with the sign-up section is given to the user, and the user can access the web application after the registration and authentication.</li>
 <li>Upon login, the user will be greeted with the website page. From here, the user will be able to create notes which appear as boxes on the left side and add calendar events to the calendar on the right side.</li>
@@ -10,7 +10,7 @@
 <li>In the right side of the screen, the calendar is shown to the user and user is allowed to add the event, including its detailed description, time, and location. Since the space for each day is limited, the simplified view with the event title is initially shown and once the user clicks the specific day, the modal appears to show all events with description, time, and location.</li>
 </ul>
 
-# Add-on features:
+### Add-on features:
 <ul>
 
 <li>The user will be able to color notes and events when creating or after by using a dropdown for color selection.</li>
@@ -24,7 +24,7 @@ User can switch from calendar view to weekly view and see a detailed weekly sche
 <li>User can change default color scheme in website settings.</li>
 </ul>
 
-## Team Roles
+### Team Roles
 <ul>
 <li>Keith Carolus - AWS server configuration, administration, and security, architectural and interface design and abstraction, support in all areas as needed</li>
 <li>Kun Woo Cho - Frontend and backend development for lists, GPS and voice add-on features</li>
