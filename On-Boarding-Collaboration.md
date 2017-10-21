@@ -10,10 +10,28 @@ The 'UI' folder contains all libraries, stylesheets, images, etc. to properly re
 
 ## The Tasks
 
-Add your code reviewer as the person who make the issue.
+As a collaborator, we would like you to follow certain protocol. For a specific issue you are assigned to, you should create a separate branch with a meaningful name. Once you are done with this, make a pull request, put in the issue number in the description of the pull request, and make sure to add your code reviewer as the person who initially made the issue. List of tasks include: color events, color notes, multiple fields on notes, deadlines, and fixing the datetimepicker in the calendar modal.
 
 ### Colored Events
 
-This task requires you to add an option in the calendar's `addEventModal` to change the color of the event you are creating/editing which will appear on the calendar. In the form, you may have a dropdown list to select a color (ex. 'Red','Blue','Green',etc.) which has a value of a hex color corresponding to the color. This is not strict and you may be creative if you wish to do so.
+This task requires you to add an option in the calendar's `addEventModal`(which appears at the bottom of `index.html`) to change the color of the event you are creating/editing which will appear on the calendar. In the modal form, you may have a dropdown list to select a color (ex. 'Red','Blue','Green',etc.) which has a value of a hex color corresponding to the color. This is not strict and you may be creative if you wish to do so. Upon pressing the 'Save' button in the modal, the event will be changed to the color selected in the dropdown menu.
 
-Our webpage uses a 
+### Colored Notes
+
+This task is similar to colored events, except we want the user to have the ability to change the colors of the notes.
+
+### Fixing datetimepicker in the Calendar Modal
+
+Currently, when a user clicks on the 'Start Time' or 'End Time' fields on the `addEventModal`, a datetimepicker pops up. The issue is that the datetimepicker is in military time which is not preferred with most users. This task requires you to find an alternative to the military time and instead use meridian time. There's freedom in how you achieve this; you may look into what the bootstrap-datetimepicker library is capable of, or see if there's a library you can use instead of bootstrap-datetimepicker that can accommodate this. We would like you to add this functionality to the modal, and make sure that the meridian time is transparent to the rest of the code (Time appears correctly on the calendar, modal is properly repopulated upon editing, etc.)
+
+### Multiple Fields on Notes
+
+
+
+### Deadlines
+
+
+
+If you have any questions on the above, please don't hesitate to contact us on the [TaDa Public Ryver Channel](https://cseub.ryver.com/index.html#forums/1157294/chat). Make sure to @ us so that we get a notification.
+
+We look forward to working with you!
