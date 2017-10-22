@@ -5,7 +5,7 @@ Welcome to the TaDa wiki!
 # User Stories
 ### MVP
 <ul>
-<li>The login system with the sign-up section is given to the user, and the user can access the web application after the registration and authentication.</li>
+<li>The login system with the sign-in section is given to the user, and the user can access the web application after the authentication through Google sign-in.</li>
 <li>Upon login, the user will be greeted with the website page. From here, the user will be able to create notes which appear as boxes on the left side and add calendar events to the calendar on the right side.</li>
 <li>When the user re-enters the application, the saved notes and events from the web server database will appear to the user.</li>
 <li>In the left of the partitioned screen, the user interface for notes is presented to the user. When the user creates the note, note boxes appear for the user to write the text.</li>
