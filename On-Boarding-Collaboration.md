@@ -18,18 +18,17 @@ This task requires you to add an option in the calendar's `addEventModal`(which 
 
 ### Colored Notes
 
-This task is similar to colored events, except we want the user to have the ability to change the colors of the notes.
+This task is similar to colored events, except we want the user to have the ability to change the colors of the notes. Specifically, we would like to make a circular button next to the delete button in each note that once user clicks, it provides a dropdown list of pastel colors. Initially, note color will be random upon creating but should be able to change individually using the aforementioned button. You can look at the CSS code for delete button to get some ideas of how to design ('note.css')
 
 ### Fixing datetimepicker in the Calendar Modal
 
 Currently, when a user clicks on the 'Start Time' or 'End Time' fields on the `addEventModal`, a datetimepicker pops up. The issue is that the datetimepicker is in military time which is not preferred with most users. This task requires you to find an alternative to the military time and instead use meridian time (am, pm) in the user interface. There's freedom in how you can achieve this; you may look into what the bootstrap-datetimepicker library is capable of, or see if there's a library you can use instead of bootstrap-datetimepicker that can accommodate this. We would like you to add this functionality to the modal, and make sure that the meridian time is transparent to the rest of the code (Time appears correctly on the calendar, modal is properly repopulated upon editing, time stored in database, etc.)
 
 ### Multiple Fields on Notes
-
-
+Other than title and text fields on notes, we would like to add one more field for date and time. This field would be placed under the title field. The format of date and time for this field must be fixed and identical to the format in the Calendar UI. Also, it would be good if datetimepicker modal can be implemented in this field as it is used in Calendar UI. The reason behind this is that we will later be implementing the automatic transfer from the note event to the calendar event. 
 
 ### Deadlines
-
+We would like to implement the deadline functionality for both the note and calendar.
 
 
 ---
