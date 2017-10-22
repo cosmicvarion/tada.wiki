@@ -33,6 +33,6 @@ Currently, when a user clicks on the 'Start Time' or 'End Time' fields on the `a
 
 
 ---
-If you have any questions on the above, please don't hesitate to contact us on the [TaDa Public Ryver Channel](https://cseub.ryver.com/index.html#forums/1157294/chat). Make sure to @ us so that we get a notification.
+If you have any questions on the above, please don't hesitate to contact us on the [TaDa Public Ryver Channel](https://cseub.ryver.com/index.html#forums/1157294/chat). Make sure to @ ssingh32, kunwooch, cosmicvarion, Robert_R so that we get a notification.
 
 We look forward to working with you!
