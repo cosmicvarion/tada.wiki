@@ -18,7 +18,7 @@ This task requires you to add an option in the calendar's `addEventModal`(which 
 
 ### Colored Notes
 
-This task is similar to colored events, except we want the user to have the ability to change the colors of the notes. Specifically, we would like to make a circular button next to the delete button in each note that once user clicks, it provides a dropdown list of pastel colors. Initially, note color will be random upon creating but should be able to change individually using the aforementioned button. You can look at the CSS code for delete button to get some ideas of how to design ('note.css')
+This task is similar to colored events, except we want the user to have the ability to change the colors of the notes. Specifically, we would like to make a circular button next to the delete button in each note that once user clicks, it provides a dropdown list of pastel colors. Initially, note color will be random upon creating but should be able to change individually using the aforementioned button. You can look at the CSS code for delete button to get some ideas of how to design ('note.css' under ../UI/note directory)
 
 ### Fixing datetimepicker in the Calendar Modal
 
