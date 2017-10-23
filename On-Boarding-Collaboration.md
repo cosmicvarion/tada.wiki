@@ -32,9 +32,9 @@ Currently, when a user clicks on the 'Start Time' or 'End Time' fields on the `a
 
 ### Multiple Fields on Notes
 
-Other than title and text fields on notes, we would like to add one more field for date and time. This field would be placed under the title field. The format of date and time for this field must be fixed and identical to the format in the Calendar UI. Also, it would be good if datetimepicker modal can be implemented in this field as it is used in Calendar UI. The reason behind this is that we will later be implementing the automatic transfer from the note event to the calendar event. 
+Other than the title on notes, we would like to add another field for date and time and support for multiple text fields. The date and time field would be placed under the title field. The format of date and time for this field must be fixed and identical to the format in the Calendar UI. Also, it would be good if datetimepicker modal can be implemented in this field as it is used in Calendar UI. The reason behind this is that we will later be implementing the automatic transfer from the note event to the calendar event. The support for multiple text fields already exists in the backend, JS just needs to be written to intuitively add more text fields. 
 
 ---
-If you have any questions on the above, please don't hesitate to contact us on the [TaDa Public Ryver Channel](https://cseub.ryver.com/index.html#forums/1157294/chat). Make sure to @ ssingh32, kunwooch, cosmicvarion, Robert_R so that we get a notification.
+If you have any questions on the above, please don't hesitate to contact us on the [TaDa Public Ryver Channel](https://cseub.ryver.com/index.html#forums/1157294/chat). Make sure to @ team, or ssingh32, kunwooch, cosmicvarion, and Robert_R so that we get a notification.
 
 We look forward to working with you!
